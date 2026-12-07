@@ -1,0 +1,11 @@
+/home/ndulu/PERSONAL_DATA/MY_DATA/CODES/MY_PROJECTS/CLUB/UBC/udom_book_club/src/main/java/ndulu/udom_book_club/JakartaRestConfiguration.java
+/home/ndulu/PERSONAL_DATA/MY_DATA/CODES/MY_PROJECTS/CLUB/UBC/udom_book_club/src/main/java/ndulu/udom_book_club/listeners/AppLifecycleListener.java
+/home/ndulu/PERSONAL_DATA/MY_DATA/CODES/MY_PROJECTS/CLUB/UBC/udom_book_club/src/main/java/ndulu/udom_book_club/resources/JakartaEE11Resource.java
+/home/ndulu/PERSONAL_DATA/MY_DATA/CODES/MY_PROJECTS/CLUB/UBC/udom_book_club/src/main/java/ndulu/udom_book_club/servlets/AdminDashboardServlet.java
+/home/ndulu/PERSONAL_DATA/MY_DATA/CODES/MY_PROJECTS/CLUB/UBC/udom_book_club/src/main/java/ndulu/udom_book_club/servlets/DashboardServlet.java
+/home/ndulu/PERSONAL_DATA/MY_DATA/CODES/MY_PROJECTS/CLUB/UBC/udom_book_club/src/main/java/ndulu/udom_book_club/servlets/HomeServlet.java
+/home/ndulu/PERSONAL_DATA/MY_DATA/CODES/MY_PROJECTS/CLUB/UBC/udom_book_club/src/main/java/ndulu/udom_book_club/servlets/LiveRoomServlet.java
+/home/ndulu/PERSONAL_DATA/MY_DATA/CODES/MY_PROJECTS/CLUB/UBC/udom_book_club/src/main/java/ndulu/udom_book_club/servlets/LoginServlet.java
+/home/ndulu/PERSONAL_DATA/MY_DATA/CODES/MY_PROJECTS/CLUB/UBC/udom_book_club/src/main/java/ndulu/udom_book_club/servlets/LogoutServlet.java
+/home/ndulu/PERSONAL_DATA/MY_DATA/CODES/MY_PROJECTS/CLUB/UBC/udom_book_club/src/main/java/ndulu/udom_book_club/servlets/RegisterServlet.java
+/home/ndulu/PERSONAL_DATA/MY_DATA/CODES/MY_PROJECTS/CLUB/UBC/udom_book_club/src/main/java/ndulu/udom_book_club/websockets/LiveRoomSignalingEndpoint.java
